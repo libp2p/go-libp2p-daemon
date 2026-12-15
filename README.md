@@ -1,10 +1,4 @@
-> [!WARNING]
-> ## 🚧 This repository is no longer maintained 🚧
->
-> This project may still be used in legacy tests but is **not safe for use in production** due to security issues and lack of active maintenance.
->
-> For modern libp2p examples, including how to build your own daemons and services, see:
-> https://github.com/libp2p/go-libp2p/tree/master/examples
+
 
 # libp2p Daemon
 
